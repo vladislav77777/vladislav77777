@@ -10,6 +10,26 @@ I design and scale backend services handling **15–20k requests per second**, s
 
 ---
 
+## Selected projects
+
+### Trace Ledger
+
+Investigate a missing driver payout, recover from a worker crash and compare the wallet debit with the bank statement.
+
+Java · Temporal · Python · React
+
+[Interactive demo](https://vladislav77777.github.io/trace-ledger/) · [Repository](https://github.com/vladislav77777/trace-ledger)
+
+### Fleet Sourcing
+
+Compare bids for fleet parts, adjust the delivery deadline and review a purchase order against the depot budget.
+
+TypeScript · Next.js · Medusa · PydanticAI
+
+[Interactive demo](https://vladislav77777.github.io/fleet-sourcing/) · [Repository](https://github.com/vladislav77777/fleet-sourcing)
+
+---
+
 ## 💼 Experience
 
 ### Maxim Technology | Software Engineer
