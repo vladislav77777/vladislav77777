@@ -12,21 +12,21 @@ I design and scale backend services handling **15–20k requests per second**, s
 
 ## Selected projects
 
-### Trace Ledger
+[![Watch Trace Ledger in 29 seconds](images/trace-ledger.svg)](https://vladislav77777.github.io/trace-ledger/video.html)
 
-Trace a missing payout, resume a saved investigation and review the evidence checked by Java and a Qwen agent.
+**Trace Ledger** · Java · Python · React · Qwen
 
-Java · Temporal · Python · React
+The wallet shows a €765 debit. The bank settled €756 under the same reference. Three agents check the evidence, and the API blocks reconciliation until the discrepancy is resolved.
 
-[Interactive demo](https://vladislav77777.github.io/trace-ledger/) · [Repository](https://github.com/vladislav77777/trace-ledger)
+**[Try the demo](https://vladislav77777.github.io/trace-ledger/)** · [Watch video (29s)](https://vladislav77777.github.io/trace-ledger/video.html) · [Source code](https://github.com/vladislav77777/trace-ledger) · [Architecture](https://github.com/vladislav77777/trace-ledger#architecture)
 
-### Fleet Sourcing
+[![Watch Fleet Sourcing in 28 seconds](images/fleet-sourcing.svg)](https://vladislav77777.github.io/fleet-sourcing/video.html)
 
-Compare supplier bids by delivery date and ask a Qwen agent to check the trade-offs before approving a sandbox order.
+**Fleet Sourcing** · TypeScript · Next.js · Python · Qwen
 
-TypeScript · Next.js · Medusa · PydanticAI
+Giving the Berlin depot three more days saves **€381.60** on 118 brake kits. Move the deadline to see which of 24 offers qualify, inspect the agents’ recommendation and approve a draft order.
 
-[Interactive demo](https://vladislav77777.github.io/fleet-sourcing/) · [Repository](https://github.com/vladislav77777/fleet-sourcing)
+**[Try the demo](https://vladislav77777.github.io/fleet-sourcing/)** · [Watch video (28s)](https://vladislav77777.github.io/fleet-sourcing/video.html) · [Source code](https://github.com/vladislav77777/fleet-sourcing) · [Architecture](https://github.com/vladislav77777/fleet-sourcing#architecture)
 
 ---
 
