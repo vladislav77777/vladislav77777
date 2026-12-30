@@ -83,7 +83,7 @@ Bachelor's Degree in Computer Science (Software Engineering)
 - [Website](https://vladislav77777.github.io/)
 - [CV](https://docs.google.com/document/d/1ZM2YSbOvwWmTIithJWUtnGCOxsbTnSilHBRI3RVyMA4/edit?tab=t.0)
 - [LinkedIn](https://www.linkedin.com/in/grigorev-vladislove)
-- [Telegram](https://t.me/vladislove_grigorev)
+- [Telegram](https://t.me/vladislove_xxx)
 - [Email](mailto:vgrigorev2004s@gmail.com)
 
 ## 📊 GitHub Stats
