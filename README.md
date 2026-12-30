@@ -1,12 +1,29 @@
 ## Hi, I'm Vladislav 👋
 
-**Software Engineer with 5+ years of experience** building distributed systems for fintech and mobility platforms.
+**AI Engineer · LLM applications, multi-agent systems and backend infrastructure**
 
-I design and scale backend services handling **15–20k requests per second**, supporting a platform with **$12M+ in monthly ride transaction volume**. My work focuses on reliability, performance, and turning complex business requirements into maintainable software.
+I build AI agents that investigate missing payouts and compare supplier bids. I use Python and FastAPI to coordinate the agents, run Qwen locally with llama.cpp and expose each handoff for review. Payment and budget checks stay in code.
 
-**Java · Go · Spring Boot · PostgreSQL · Apache Kafka · Redis · Kubernetes**
+I bring **5+ years in software engineering** across banking and mobility, including services handling **15–20k requests per second** at peak.
 
 [Website](https://vladislav77777.github.io/) · [CV](https://docs.google.com/document/d/1ZM2YSbOvwWmTIithJWUtnGCOxsbTnSilHBRI3RVyMA4/edit?tab=t.0) · [LinkedIn](https://www.linkedin.com/in/grigorev-vladislove)
+
+---
+
+## Experience
+
+### Maxim Technology · Software Engineer
+**Aug 2023 – Present**
+
+- Led a team of **4 backend engineers** working on pricing and order processing for a platform with **$12M+ in monthly ride transactions**.
+- Cut PostgreSQL query time from **900 ms to 440 ms** by rewriting queries and adding composite indexes. Used Redis and Spring Cache to reduce repeated reads.
+- Reduced Kafka processing incidents with retries, dead-letter queues and schema compatibility checks. Tuned Kubernetes autoscaling for peak demand.
+
+### Allica Bank · Software Engineer
+**Feb 2021 – Jul 2023**
+
+- Built payment services and banking integrations handling up to **12,000 transaction requests per day**. Added validation, timeouts and circuit breakers to contain upstream failures.
+- Used Prometheus, Grafana and Jaeger to trace incidents across services. Added Avro compatibility checks before deploying event schema changes.
 
 ---
 
@@ -14,15 +31,15 @@ I design and scale backend services handling **15–20k requests per second**, s
 
 [![Watch Trace Ledger in 29 seconds](images/trace-ledger.svg)](https://vladislav77777.github.io/trace-ledger/video.html)
 
-**Trace Ledger** · Java · Python · React · Qwen
+**Trace Ledger** · Python · FastAPI · Qwen 2.5 · Java · React
 
-The wallet shows a €765 debit. The bank settled €756 under the same reference. Three agents check the evidence, and the API blocks reconciliation until the discrepancy is resolved.
+The wallet shows a €765 debit. The bank settled €756 under the same reference. The Ledger agent passes its findings to the Bank agent. The case lead reviews both reports, and a Java check blocks reconciliation over the €9 difference.
 
 **[Try the demo](https://vladislav77777.github.io/trace-ledger/)** · [Watch video (29s)](https://vladislav77777.github.io/trace-ledger/video.html) · [Source code](https://github.com/vladislav77777/trace-ledger) · [Architecture](https://github.com/vladislav77777/trace-ledger#architecture)
 
 [![Watch Fleet Sourcing in 28 seconds](images/fleet-sourcing.svg)](https://vladislav77777.github.io/fleet-sourcing/video.html)
 
-**Fleet Sourcing** · TypeScript · Next.js · Python · Qwen
+**Fleet Sourcing** · Python · FastAPI · Qwen 2.5 · TypeScript · Next.js
 
 Giving the Berlin depot three more days saves **€381.60** on 118 brake kits. Move the deadline to see which of 24 offers qualify, inspect the agents’ recommendation and approve a draft order.
 
@@ -30,45 +47,16 @@ Giving the Berlin depot three more days saves **€381.60** on 118 brake kits. M
 
 ---
 
-## 💼 Experience
+## AI engineering stack
 
-### Maxim Technology | Software Engineer
-**Aug 2023 – Present**
-
-- Led **4 backend engineers** responsible for ride pricing and order processing services handling a combined peak load of **15–20k RPS**.
-- Supported a mobility platform with **$12M+ in monthly ride transaction volume**.
-- Reduced pricing calculation latency and kept ride quote responses stable during peak traffic.
-- Reduced critical **PostgreSQL query execution time from 900 ms to 440 ms** through query redesign and composite indexes.
-- Introduced **Redis and Spring Cache** to reduce database load on frequently accessed data.
-- Strengthened **Kafka** processing with dead-letter queues, retries with backoff, and **Confluent Schema Registry**, reducing message-processing incidents.
-- Used **Kubernetes autoscaling and resource tuning** to accommodate traffic spikes.
-
-### Allica Bank | Software Engineer
-**Feb 2021 – Jul 2023**
-
-- Stabilized banking API integrations with input validation, timeouts, retries, and circuit breakers.
-- Developed payment processing and banking integrations supporting up to **12k transaction requests per day**.
-- Improved incident diagnosis with **Prometheus, Grafana, Jaeger, and trace IDs** across distributed services.
-- Introduced **Avro schemas and Schema Registry compatibility checks** to reduce incompatible event releases.
-
----
-
-## 🛠 Technologies
-
-**Languages & Backend**  
-Java 17/21, Go, Spring Boot, Spring Web, Spring Data, Spring Security, Spring Cache, Hibernate, MapStruct, Jakarta Validation
-
-**Data & Messaging**  
-PostgreSQL, MongoDB, H2, Redis, Apache Kafka, RabbitMQ, Avro, Confluent Schema Registry, Flyway, Liquibase
-
-**Infrastructure & Delivery**  
-Docker, Kubernetes, AWS, Amazon S3, MinIO, Jenkins, CI/CD, GitHub, GitLab, Maven, Gradle, Linux
-
-**Observability & Testing**  
-Prometheus, Grafana, Jaeger, Elasticsearch, JMeter, VisualVM, JUnit 5, Mockito, Testcontainers
-
-**APIs & Security**  
-REST, OpenAPI, OAuth2, SSL/TLS, Apache HTTP Client
+| Area | Tools and techniques |
+| --- | --- |
+| Models and inference | OpenAI API, Anthropic API, Qwen, llama.cpp |
+| Agent workflows | LangGraph, LangChain, PydanticAI, Temporal, MCP, tool calling, structured outputs |
+| Retrieval | RAG, embeddings, vector search, pgvector, Elasticsearch |
+| Evaluation and tracing | LLM evaluations, regression tests, LangSmith, Jaeger, Prometheus, Grafana |
+| APIs and services | Python, FastAPI, Pydantic, TypeScript, Java, Spring Boot, Go |
+| Data and deployment | PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, CI/CD |
 
 ---
 
