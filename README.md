@@ -14,7 +14,7 @@ I design and scale backend services handling **15–20k requests per second**, s
 
 ### Trace Ledger
 
-Investigate a missing driver payout, recover from a worker crash and compare the wallet debit with the bank statement.
+Trace a missing payout, resume a saved investigation and review the evidence checked by Java and a Qwen agent.
 
 Java · Temporal · Python · React
 
@@ -22,7 +22,7 @@ Java · Temporal · Python · React
 
 ### Fleet Sourcing
 
-Compare bids for fleet parts, adjust the delivery deadline and review a purchase order against the depot budget.
+Compare supplier bids by delivery date and ask a Qwen agent to check the trade-offs before approving a sandbox order.
 
 TypeScript · Next.js · Medusa · PydanticAI
 
