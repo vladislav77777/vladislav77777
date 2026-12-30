@@ -12,18 +12,29 @@ I bring **5+ years in software engineering** across banking and mobility, includ
 
 ## Experience
 
-### Maxim Technology · Software Engineer
+### Maxim Technology · Software Engineer / Tech Lead
 **Aug 2023 – Present**
 
-- Led a team of **4 backend engineers** working on pricing and order processing for a platform with **$12M+ in monthly ride transactions**.
-- Cut PostgreSQL query time from **900 ms to 440 ms** by rewriting queries and adding composite indexes. Used Redis and Spring Cache to reduce repeated reads.
-- Reduced Kafka processing incidents with retries, dead-letter queues and schema compatibility checks. Tuned Kubernetes autoscaling for peak demand.
+- Led a **10-person engineering team** responsible for ride pricing, order distribution, and real-time decision-making across a global mobility platform handling **15–20k RPS** and **$12M+ in monthly transactions**.
+- Designed and implemented a distributed dynamic pricing engine incorporating real-time demand, driver availability, geospatial data, and historical ride patterns.
+- Architected an event-driven platform for real-time processing of ride lifecycle events, enabling independent scaling of pricing, dispatch, and payment services.
+- Introduced LLM-powered agents for payment investigations, operational incident analysis, and automated reconciliation across internal financial systems.
+- Built a RAG-based internal engineering assistant integrating technical documentation, service dependencies, and historical incidents to accelerate production troubleshooting.
+- Led the migration of business-critical services from a monolithic architecture to independently deployable microservices, introducing resilience patterns, distributed tracing, and automated recovery.
+- Owned technical roadmaps, architectural decisions, engineering standards, and production reliability across multiple backend services.
+- Established evaluation pipelines for AI agents, including regression testing, tool-call validation, hallucination detection, and human-in-the-loop approval workflows.
+
+**Tech stack** · Python, Java, Go, FastAPI, LangGraph, LangChain, Temporal, PostgreSQL, Redis, Kafka, Elasticsearch, Kubernetes, AWS, Prometheus, Grafana.
 
 ### Allica Bank · Software Engineer
 **Feb 2021 – Jul 2023**
 
-- Built payment services and banking integrations handling up to **12,000 transaction requests per day**. Added validation, timeouts and circuit breakers to contain upstream failures.
-- Used Prometheus, Grafana and Jaeger to trace incidents across services. Added Avro compatibility checks before deploying event schema changes.
+- Built payment processing services and banking integrations handling up to **12,000 transaction requests per day**.
+- Hardened banking API integrations against upstream failures with input validation, timeouts, retries, and circuit breakers.
+- Traced payment requests across distributed services using Jaeger and shared trace IDs. Used Prometheus and Grafana to investigate incidents.
+- Introduced Avro schemas and Schema Registry compatibility checks to catch breaking changes before deploying new versions of banking services.
+
+**Tech stack** · Avro, Schema Registry, Prometheus, Grafana, Jaeger.
 
 ---
 
