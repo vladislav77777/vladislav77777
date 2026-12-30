@@ -73,7 +73,7 @@ Giving the Berlin depot three more days saves **€381.60** on 118 brake kits. M
 
 ## 🎓 Education
 
-**Innopolis University · 2022–2026**  
+**Innopolis University**<br>
 Bachelor's Degree in Computer Science (Software Engineering)
 
 ---
