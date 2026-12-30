@@ -48,13 +48,13 @@ A €765 payout is missing. Five agents investigate the transfer. When the bank 
 
 **[Try the demo](https://vladislav77777.github.io/trace-ledger/)** · [Watch Temporal recovery (40s)](https://vladislav77777.github.io/trace-ledger/video.html) · [Source code](https://github.com/vladislav77777/trace-ledger) · [Architecture](https://github.com/vladislav77777/trace-ledger#architecture)
 
-[![Watch Fleet Sourcing in 28 seconds](images/fleet-sourcing.svg)](https://vladislav77777.github.io/fleet-sourcing/video.html)
+[![Watch Fleet Sourcing in 51 seconds](images/fleet-sourcing.svg)](https://vladislav77777.github.io/fleet-sourcing/video.html)
 
-**Fleet Sourcing** · Python · FastAPI · Qwen 2.5 · TypeScript · Next.js
+**Fleet Sourcing** · Medusa · PydanticAI · Temporal · PostgreSQL · FastAPI · Next.js
 
-Giving the Berlin depot three more days saves **€381.60** on 118 brake kits. Move the deadline to see which of 24 offers qualify, inspect the agents’ recommendation and approve a draft order.
+Berlin needs 118 brake kits in five days. When the supplier withdraws, Temporal keeps the stock and quote checks. The agents split the order between two suppliers and ask the buyer to approve the new price and delivery date.
 
-**[Try the demo](https://vladislav77777.github.io/fleet-sourcing/)** · [Watch video (28s)](https://vladislav77777.github.io/fleet-sourcing/video.html) · [Source code](https://github.com/vladislav77777/fleet-sourcing) · [Architecture](https://github.com/vladislav77777/fleet-sourcing#architecture)
+**[Try the demo](https://vladislav77777.github.io/fleet-sourcing/)** · [Watch Temporal recovery (51s)](https://vladislav77777.github.io/fleet-sourcing/video.html) · [Source code](https://github.com/vladislav77777/fleet-sourcing) · [Architecture](https://github.com/vladislav77777/fleet-sourcing#architecture)
 
 ---
 
