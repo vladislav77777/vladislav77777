@@ -40,13 +40,13 @@ I design AI systems for payment investigations and incident response. I define w
 
 ## Selected projects
 
-[![Watch Trace Ledger in 29 seconds](images/trace-ledger.svg)](https://vladislav77777.github.io/trace-ledger/video.html)
+[![Watch Trace Ledger in 40 seconds](images/trace-ledger.svg)](https://vladislav77777.github.io/trace-ledger/video.html)
 
-**Trace Ledger** · Python · FastAPI · Qwen 2.5 · Java · React
+**Trace Ledger** · Temporal · PostgreSQL · Python · FastAPI · Java · React
 
-The wallet shows a €765 debit. The bank settled €756 under the same reference. The Ledger agent passes its findings to the Bank agent. The case lead reviews both reports, and a Java check blocks reconciliation over the €9 difference.
+A €765 payout is missing. Five agents investigate the transfer. When the bank lookup fails, Temporal retries it without repeating the wallet or document checks. The bank settled €756, so the operator escalates the €9 difference.
 
-**[Try the demo](https://vladislav77777.github.io/trace-ledger/)** · [Watch video (29s)](https://vladislav77777.github.io/trace-ledger/video.html) · [Source code](https://github.com/vladislav77777/trace-ledger) · [Architecture](https://github.com/vladislav77777/trace-ledger#architecture)
+**[Try the demo](https://vladislav77777.github.io/trace-ledger/)** · [Watch Temporal recovery (40s)](https://vladislav77777.github.io/trace-ledger/video.html) · [Source code](https://github.com/vladislav77777/trace-ledger) · [Architecture](https://github.com/vladislav77777/trace-ledger#architecture)
 
 [![Watch Fleet Sourcing in 28 seconds](images/fleet-sourcing.svg)](https://vladislav77777.github.io/fleet-sourcing/video.html)
 
