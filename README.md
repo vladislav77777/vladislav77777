@@ -1,6 +1,6 @@
 ## Hi, I'm Vladislav 👋
 
-**AI Engineer & Tech Lead · Multi-agent systems and distributed systems**
+**Senior Software AI Engineer · Multi-agent systems and distributed systems**
 
 I’ve spent **5+ years** building systems for banking and mobility. At Maxim Technology, I led a **10-person engineering team** on a platform handling **15–20k requests per second** at peak. I designed its event-driven architecture so pricing, dispatch and payments could scale independently.
 
