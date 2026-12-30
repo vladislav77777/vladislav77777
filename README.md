@@ -1,10 +1,10 @@
 ## Hi, I'm Vladislav 👋
 
-**AI Engineer · LLM applications, multi-agent systems and backend infrastructure**
+**AI Engineer & Tech Lead · Multi-agent systems and distributed systems**
 
-I build AI agents that investigate missing payouts and compare supplier bids. I use Python and FastAPI to coordinate the agents, run Qwen locally with llama.cpp and expose each handoff for review. Payment and budget checks stay in code.
+I’ve spent **5+ years** building systems for banking and mobility. At Maxim Technology, I led a **10-person engineering team** on a platform handling **15–20k requests per second** at peak. I designed its event-driven architecture so pricing, dispatch and payments could scale independently.
 
-I bring **5+ years in software engineering** across banking and mobility, including services handling **15–20k requests per second** at peak.
+I design AI systems for payment investigations and incident response. I define what agents can decide, which rules the underlying services enforce and when a human takes over. I also set up evaluations to catch incorrect tool calls and unsupported conclusions before release.
 
 [Website](https://vladislav77777.github.io/) · [CV](https://docs.google.com/document/d/1ZM2YSbOvwWmTIithJWUtnGCOxsbTnSilHBRI3RVyMA4/edit?tab=t.0) · [LinkedIn](https://www.linkedin.com/in/grigorev-vladislove)
 
